@@ -8,7 +8,7 @@
   "since": "2026-12-08T16:20:20.685364+00:00"
  },
  "The Flight Deal (LAX)": {
-  "alerted": false,
+  "alerted": true,
   "last_problem": "could not fetch feed (403 Client Error: Forbidden for url: https://www.theflightdeal.com/category/flight-deals/lax/feed/)",
   "ok": false,
   "since": "2026-12-08T17:20:16.810185+00:00"

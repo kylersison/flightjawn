@@ -4,10 +4,8 @@
   "since": "2026-11-28T07:27:45.410223+00:00"
  },
  "Secret Flying": {
-  "alerted": false,
-  "last_problem": "https://www.secretflying.com/usa-flight-deals/: could not fetch (Response ended prematurely)",
-  "ok": false,
-  "since": "2026-12-11T11:08:55.279972+00:00"
+  "ok": true,
+  "since": "2026-12-11T11:10:18.322051+00:00"
  },
  "The Flight Deal (LAX)": {
   "ok": true,

@@ -4,8 +4,10 @@
   "since": "2026-11-28T07:27:45.410223+00:00"
  },
  "Secret Flying": {
-  "ok": true,
-  "since": "2026-12-11T13:50:21.422438+00:00"
+  "alerted": false,
+  "last_problem": "https://www.secretflying.com/usa-flight-deals/: could not fetch (404 Client Error: Not Found for url: https://www.secretflying.com/404.shtml/)",
+  "ok": false,
+  "since": "2026-12-12T05:00:24.260861+00:00"
  },
  "The Flight Deal (LAX)": {
   "ok": true,

@@ -4,8 +4,10 @@
   "since": "2026-12-13T16:20:17.636004+00:00"
  },
  "Secret Flying": {
-  "ok": true,
-  "since": "2026-12-24T10:10:24.381227+00:00"
+  "alerted": false,
+  "last_problem": "https://www.secretflying.com/error-fares/: could not fetch (HTTPSConnectionPool(host='www.secretflying.com', port=443): Read timed out. (read timeout=15))",
+  "ok": false,
+  "since": "2026-12-24T15:54:56.373111+00:00"
  },
  "The Flight Deal (LAX)": {
   "ok": true,

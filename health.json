@@ -8,10 +8,8 @@
   "since": "2026-12-25T20:00:28.259960+00:00"
  },
  "The Flight Deal (LAX)": {
-  "alerted": false,
-  "last_problem": "could not fetch feed (520 Server Error: <none> for url: https://www.theflightdeal.com/category/flight-deals/lax/feed/)",
-  "ok": false,
-  "since": "2026-12-26T03:00:36.793414+00:00"
+  "ok": true,
+  "since": "2026-12-26T03:20:36.192646+00:00"
  },
  "Travel Pirates": {
   "ok": true,

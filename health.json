@@ -9,7 +9,7 @@
  },
  "The Flight Deal (LAX)": {
   "alerted": false,
-  "last_problem": "could not fetch feed (HTTPSConnectionPool(host='www.theflightdeal.com', port=443): Read timed out. (read timeout=15))",
+  "last_problem": "could not fetch feed (520 Server Error: <none> for url: https://www.theflightdeal.com/category/flight-deals/lax/feed/)",
   "ok": false,
   "since": "2026-12-26T03:00:36.793414+00:00"
  },

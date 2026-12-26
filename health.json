@@ -8,8 +8,10 @@
   "since": "2026-12-25T20:00:28.259960+00:00"
  },
  "The Flight Deal (LAX)": {
-  "ok": true,
-  "since": "2026-12-26T02:40:38.768129+00:00"
+  "alerted": false,
+  "last_problem": "could not fetch feed (HTTPSConnectionPool(host='www.theflightdeal.com', port=443): Read timed out. (read timeout=15))",
+  "ok": false,
+  "since": "2026-12-26T03:00:36.793414+00:00"
  },
  "Travel Pirates": {
   "ok": true,
